@@ -1,0 +1,3 @@
+src/repo_extractor/env.py
+*__pycache__
+.vscode
